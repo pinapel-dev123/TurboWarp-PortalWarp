@@ -1,5 +1,6 @@
 # PortalWarp
-PortalWarp is a web portal of official turbowarp.  
+PortalWarp is a web portal of official TurboWarp.  
+  
 NEED A WIFI BTW!
 
 ## Features:
@@ -11,5 +12,5 @@ NEED A WIFI BTW!
 6.Chromium under the hood  
 
 ## Bugs:
-1.Glitchy UI (just rotate to protait and then back to landscape)
+1.Glitchy UI (just rotate to portrait and then back to landscape)
 
