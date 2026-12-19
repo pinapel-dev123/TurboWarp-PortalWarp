@@ -1,7 +1,7 @@
 # PortalWarp
 PortalWarp is a web portal of official TurboWarp.  
 
-#### Yes its need a wifi! 
+#### Yes, it needs internet! 
   
 ## Why PortalWarp?
 Because Portal Web + TurboWarp = PortalWarp  
